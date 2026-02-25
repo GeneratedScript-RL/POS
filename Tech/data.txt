@@ -1,0 +1,15 @@
+[USERS]
+asd|asd|Cashier
+cashier|cashier123|Cashier
+admin|admin123|Admin
+
+[CATEGORIES]
+1|General
+
+[ITEMS]
+1|New Item|1|0.0|115||||
+
+[TRANSACTIONS]
+1|asd|1771932520017|400.0|New Item:100.0:4
+2|asd|1771933685723|0.0|New Item:0.0:6
+3|asd|1771934608055|0.0|New Item:0.0:2
